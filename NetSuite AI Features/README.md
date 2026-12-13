@@ -32,7 +32,7 @@
 | Connect ChatGPT or other AI clients, and build custom tools | [Document 05: AI Connector Beyond Claude](./Document-05-AI-Connector-Beyond-Claude/) |
 | Judge what is safe to enable | The security and checklist sections of each document |
 
----
+--- 
 
 ## 📚 All documents
 
