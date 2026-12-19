@@ -10,7 +10,7 @@
 
 **Managing generative AI prompts in NetSuite, without hard-coding them.**
 
-[📄 Word document](/PromptStudio_TextEnhance_NetSuite_Week34.docx) · [📕 PDF](/PromptStudio_TextEnhance_NetSuite_Week34.pdf) · [🏠 Main repo](https://github.com/ManojMohite2002/NetSuite-Learning)
+[📄 Word document](PromptStudio_TextEnhance_NetSuite_Week34.docx) · [📕 PDF](PromptStudio_TextEnhance_NetSuite_Week34.pdf) · [🏠 Main repo](https://github.com/ManojMohite2002/NetSuite-Learning)
 
 </div>
 
