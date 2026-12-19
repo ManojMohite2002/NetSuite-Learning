@@ -10,7 +10,7 @@
 
 **Managing generative AI prompts in NetSuite, without hard-coding them.**
 
-[📄 Word document](docs/PromptStudio_TextEnhance_NetSuite_Week34.docx) · [📕 PDF](docs/PromptStudio_TextEnhance_NetSuite_Week34.pdf) · [🏠 Main repo](https://github.com/ManojMohite2002/NetSuite-Learning)
+[📄 Word document](/PromptStudio_TextEnhance_NetSuite_Week34.docx) · [📕 PDF](/PromptStudio_TextEnhance_NetSuite_Week34.pdf) · [🏠 Main repo](https://github.com/ManojMohite2002/NetSuite-Learning)
 
 </div>
 
@@ -183,9 +183,9 @@ Week34_PromptStudio_TextEnhance/
 │   ├── 05-evaluateprompt-flow.png
 │   ├── 06-ai-series-roadmap.png
 │   └── linkedin-post-image.png
-└── docs/
-    ├── PromptStudio_TextEnhance_NetSuite_Week34.docx
-    └── PromptStudio_TextEnhance_NetSuite_Week34.pdf
+└── PromptStudio_TextEnhance_NetSuite_Week34.docx
+└──PromptStudio_TextEnhance_NetSuite_Week34.pdf
+
 ```
 
 ---
@@ -194,7 +194,5 @@ Week34_PromptStudio_TextEnhance/
 
 **Mahesh** · NetSuite Developer
 Part of the weekly [NetSuite-Learning](https://github.com/ManojMohite2002/NetSuite-Learning) series · Week 34 · 19 Dec 2026
-
-*Content is based on Oracle's official NetSuite documentation. No client or company data is included.*
 
 </div>
