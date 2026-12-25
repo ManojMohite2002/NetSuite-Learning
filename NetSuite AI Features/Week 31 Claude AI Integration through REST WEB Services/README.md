@@ -1,3 +1,13 @@
+<!-- guide:start -->
+
+![AI & automation](../../assets/guide/ai.svg)
+
+[All tracks](../../README.md) &nbsp; / &nbsp; [AI & automation](../../NetSuite%20AI%20Features/README.md) &nbsp; / &nbsp; **Week 31**
+
+[DOCX](../../NetSuite%20AI%20Features/Week%2031%20Claude%20AI%20Integration%20through%20REST%20WEB%20Services/ClaudeAPIInsideNetSuite_Week31.docx) · [PDF](../../NetSuite%20AI%20Features/Week%2031%20Claude%20AI%20Integration%20through%20REST%20WEB%20Services/ClaudeAPIInsideNetSuite_Week31.pdf) · [Glossary](../../resources/glossary.md)
+
+<!-- guide:end -->
+
 <div align="center">
 
 ![Banner](assets/banner.png)
@@ -182,9 +192,7 @@ Claude does not know your NetSuite the way you do. It does not know your custom 
 
 ## 🧭 Series navigation
 
-| ⬅️ Previous | 📍 Current | ➡️ Next |
-|---|---|---|
-| [Document 02: Claude AI Integration with NetSuite](../) | **Document 03: Claude AI Inside NetSuite** | Coming soon |
+[Return to the AI collection](../README.md) · Continue to the adjacent weeks below.
 
 ---
 
@@ -196,3 +204,11 @@ Claude does not know your NetSuite the way you do. It does not know your custom 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/manojmohite2002/)
 
 </div>
+
+<!-- trail:start -->
+
+---
+
+← [Connecting Claude through MCP](../../NetSuite%20AI%20Features/Week%2030%20NetSuite-Claude%20AI%20Integration%20%28MCP%29/README.md) &nbsp; · &nbsp; [All weeks](../../resources/weeks.md) &nbsp; · &nbsp; [SuiteScript N/llm](../../NetSuite%20AI%20Features/Week%2032%20NEetSuite%20LLM%20Module/README.md) →
+
+<!-- trail:end -->

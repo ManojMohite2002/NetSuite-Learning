@@ -1,3 +1,13 @@
+<!-- guide:start -->
+
+![Finance & tax](../assets/guide/finance.svg)
+
+[All tracks](../README.md) &nbsp; / &nbsp; [Finance & tax](../tracks/finance.md) &nbsp; / &nbsp; **Week 17**
+
+[DOCX](../Week-17%20Credit%20Management/Credit_Management_NetSuite.docx) · [Glossary](../resources/glossary.md)
+
+<!-- guide:end -->
+
 # Week 17 – Credit Management & Dunning Architecture
 
 ## Overview
@@ -316,3 +326,11 @@ Because eventually every organization discovers the difference between:
 and
 
 > Verifying that those transactions actually match the bank's records.
+
+<!-- trail:start -->
+
+---
+
+← [Record to report](../Week-16%20Record%20to%20Report%20%28R2R%29/README.md) &nbsp; · &nbsp; [All weeks](../resources/weeks.md) &nbsp; · &nbsp; [Bank reconciliation](../Week-18%20Bank%20Reconciliation/README.md) →
+
+<!-- trail:end -->

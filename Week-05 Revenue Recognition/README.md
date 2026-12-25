@@ -1,3 +1,13 @@
+<!-- guide:start -->
+
+![ERP foundations](../assets/guide/foundations.svg)
+
+[All tracks](../README.md) &nbsp; / &nbsp; [ERP foundations](../tracks/foundations.md) &nbsp; / &nbsp; **Week 05**
+
+[DOCX 1](../Week-05%20Revenue%20Recognition/Item%203.docx) · [DOCX 2](../Week-05%20Revenue%20Recognition/Item%204.docx) · [DOCX 3](../Week-05%20Revenue%20Recognition/Revenue%20Recognition.docx) · [Glossary](../resources/glossary.md)
+
+<!-- guide:end -->
+
 # Week 05 – NetSuite Revenue Recognition Architecture
 
 ## Overview
@@ -73,3 +83,11 @@ This week's documentation covers:
 Next week explores how NetSuite manages vendor transactions, procurement workflows, and expense recognition, and how purchasing activities impact financial reporting and operational efficiency.
 
 The revenue recognition engine translates billing and operational transactions into compliant financial revenue recognition.
+
+<!-- trail:start -->
+
+---
+
+← [Costing methods](../Week-04%20Costing%20Methods/README.md) &nbsp; · &nbsp; [All weeks](../resources/weeks.md) &nbsp; · &nbsp; [Enterprise system complexity](../Week-06%20Enterprise%20System%20Complexity/README.md) →
+
+<!-- trail:end -->

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="300" viewBox="0 0 1080 300">
+<defs>
+<linearGradient id="night" x2="1" y2=".4"><stop stop-color="#051327"/><stop offset="1" stop-color="#182e63"/></linearGradient>
+<pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.2" fill="#86abff" opacity=".35"/></pattern>
+</defs>
+<rect width="1080" height="300" rx="22" fill="url(#night)"/>
+<rect x="617" width="440" height="300" fill="url(#grid)"/>
+<g font-family="Arial, sans-serif">
+<text x="55" y="67" font-size="17" letter-spacing="4" font-weight="bold" fill="#63efdc">MANOJ MOHITE  /  FIELD NOTES</text>
+<text x="51" y="158" font-size="64" font-weight="bold" letter-spacing="-2" fill="#fff">NetSuite Learning</text>
+<text x="55" y="212" font-size="26" fill="#bedaff">ERP architecture, automation and AI</text>
+<rect x="55" y="249" width="40" height="5" rx="2" fill="#50e6cc"/><rect x="103" y="249" width="40" height="5" rx="2" fill="#76baff"/><rect x="151" y="249" width="40" height="5" rx="2" fill="#ffbc70"/><rect x="199" y="249" width="40" height="5" rx="2" fill="#f49cb7"/><rect x="247" y="249" width="40" height="5" rx="2" fill="#c0de74"/><rect x="295" y="249" width="40" height="5" rx="2" fill="#c6a9ff"/>
+</g>
+<g transform="translate(835 194)" stroke="#bd9afc" stroke-width="3"><path d="M-152 0L0 -63 152 0 0 63Z" fill="#312b70"/><path d="M-152 0v13L0 76 152 13V0" fill="none"/></g><g transform="translate(835 139)" stroke="#62adff" stroke-width="3"><path d="M-152 0L0 -63 152 0 0 63Z" fill="#143876"/><path d="M-152 0v13L0 76 152 13V0" fill="none"/></g><g transform="translate(835 84)" stroke="#56f0d8" stroke-width="3"><path d="M-152 0L0 -63 152 0 0 63Z" fill="#0b565e"/><path d="M-152 0v13L0 76 152 13V0" fill="none"/></g>
+<path d="M781 83l54 -22 54 22 -54 22Z M835 105v25m-54 -47v22l54 25 54 -25V83" stroke="#defdfa" stroke-width="4" fill="none"/>
+</svg>

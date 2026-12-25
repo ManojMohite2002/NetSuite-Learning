@@ -1,3 +1,13 @@
+<!-- guide:start -->
+
+![ERP foundations](../assets/guide/foundations.svg)
+
+[All tracks](../README.md) &nbsp; / &nbsp; [ERP foundations](../tracks/foundations.md) &nbsp; / &nbsp; **Week 02**
+
+[DOCX](../Week-02%20Masters/Masters.docx) · [Glossary](../resources/glossary.md)
+
+<!-- guide:end -->
+
 # Week 02 – NetSuite Master Data Architecture
 
 ## Overview
@@ -120,3 +130,11 @@ Every step depends on master data accuracy.
 ## Next Topic
 
 **Week 03 – Items Foundation**
+
+<!-- trail:start -->
+
+---
+
+← [ERP fundamentals](../week-01-erp-fundamentals/README.md) &nbsp; · &nbsp; [All weeks](../resources/weeks.md) &nbsp; · &nbsp; [Item architecture](../week-03/README.md) →
+
+<!-- trail:end -->

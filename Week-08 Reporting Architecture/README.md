@@ -1,3 +1,13 @@
+<!-- guide:start -->
+
+![System architecture](../assets/guide/architecture.svg)
+
+[All tracks](../README.md) &nbsp; / &nbsp; [System architecture](../tracks/architecture.md) &nbsp; / &nbsp; **Week 08**
+
+[DOCX](../Week-08%20Reporting%20Architecture/Reporting.docx) · [Glossary](../resources/glossary.md)
+
+<!-- guide:end -->
+
 # Week 08 – NetSuite Reporting & Valuation Architecture
 
 ## Overview
@@ -72,3 +82,11 @@ This week's documentation covers:
 ## Next Topic
 
 **Week 09 – Developer & Automation Architecture**
+
+<!-- trail:start -->
+
+---
+
+← [Item interactions](../Week-07%20System%20Interaction/README.md) &nbsp; · &nbsp; [All weeks](../resources/weeks.md) &nbsp; · &nbsp; [Development and automation](../Week-09%20Developer%20%26%20Automation%20Architecture/README.md) →
+
+<!-- trail:end -->

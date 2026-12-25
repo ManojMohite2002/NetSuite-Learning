@@ -1,3 +1,13 @@
+<!-- guide:start -->
+
+![Business processes](../assets/guide/processes.svg)
+
+[All tracks](../README.md) &nbsp; / &nbsp; [Business processes](../tracks/processes.md) &nbsp; / &nbsp; **Week 14**
+
+[DOCX](../Week-14%20Order%20to%20Cash%20Flow/Week14%20O2C%20Flow%20Architecture.docx) · [Glossary](../resources/glossary.md)
+
+<!-- guide:end -->
+
 # Week 14 – Order-to-Cash (O2C) Flow Architecture
 
 ## Overview
@@ -205,3 +215,21 @@ Because enterprise systems eventually evolve into massive synchronized machines 
 
  “Did we already recognize revenue for the product the customer just returned?”
 
+
+
+### Visual walkthrough
+
+One example sequence, which can vary by configuration.
+
+```mermaid
+flowchart LR
+ S0[Sales order] --> S1[Item fulfillment] --> S2[Invoice] --> S3[Customer payment]
+```
+
+<!-- trail:start -->
+
+---
+
+← [Purchase returns and vendor credits](../Week-13%20P2P%20Return%20Flow/README.md) &nbsp; · &nbsp; [All weeks](../resources/weeks.md) &nbsp; · &nbsp; [Sales returns and refunds](../Week-15%20O2C%20Return%20Flow/README.md) →
+
+<!-- trail:end -->

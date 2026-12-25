@@ -1,3 +1,13 @@
+<!-- guide:start -->
+
+![AI & automation](../../assets/guide/ai.svg)
+
+[All tracks](../../README.md) &nbsp; / &nbsp; [AI & automation](../../NetSuite%20AI%20Features/README.md) &nbsp; / &nbsp; **Week 29**
+
+[DOCX](../../NetSuite%20AI%20Features/Week%2029%20NetSuite%20AI%20Features/NetSuite_New_AI_Features_Document01.docx) · [PDF](../../NetSuite%20AI%20Features/Week%2029%20NetSuite%20AI%20Features/NetSuite_New_AI_Features_Document01.pdf) · [Glossary](../../resources/glossary.md)
+
+<!-- guide:end -->
+
 <div align="center">
 
 ![Banner](assets/banner.png)
@@ -111,9 +121,7 @@ flowchart LR
 
 ## 🧭 Series navigation
 
-| ⬅️ Previous | 📍 Current | ➡️ Next |
-|---|---|---|
-| [Week 28: Advanced Saved Search & Performance](../) | **Document 01: New AI Features in NetSuite** | Field Note #01: Connecting Claude AI to NetSuite |
+[Return to the AI collection](../README.md) · Continue to the adjacent weeks below.
 
 ---
 
@@ -125,3 +133,11 @@ flowchart LR
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/manojmohite2002/)
 
 </div>
+
+<!-- trail:start -->
+
+---
+
+← [Advanced search and performance](../../Week-28%20Advance%20Saved%20Search/README.md) &nbsp; · &nbsp; [All weeks](../../resources/weeks.md) &nbsp; · &nbsp; [Connecting Claude through MCP](../../NetSuite%20AI%20Features/Week%2030%20NetSuite-Claude%20AI%20Integration%20%28MCP%29/README.md) →
+
+<!-- trail:end -->

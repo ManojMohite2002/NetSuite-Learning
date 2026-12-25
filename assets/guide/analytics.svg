@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="96" viewBox="0 0 1000 96">
+<rect width="1000" height="96" rx="14" fill="#091b36"/>
+<path d="M24 22v52" stroke="#c0de74" stroke-width="5"/>
+<text x="48" y="59" font-family="Arial,sans-serif" font-weight="bold" font-size="32" fill="white">Reporting &amp; analytics</text>
+<path d="M710 21l52 27 -52 27" fill="none" stroke="#c0de74" stroke-width="7" opacity="0.2"/><path d="M750 21l52 27 -52 27" fill="none" stroke="#c0de74" stroke-width="7" opacity="0.4"/><path d="M790 21l52 27 -52 27" fill="none" stroke="#c0de74" stroke-width="7" opacity="0.6"/><path d="M830 21l52 27 -52 27" fill="none" stroke="#c0de74" stroke-width="7" opacity="0.8"/><path d="M870 21l52 27 -52 27" fill="none" stroke="#c0de74" stroke-width="7" opacity="1"/>
+</svg>

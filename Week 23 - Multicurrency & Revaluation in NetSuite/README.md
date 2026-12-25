@@ -1,3 +1,13 @@
+<!-- guide:start -->
+
+![Finance & tax](../assets/guide/finance.svg)
+
+[All tracks](../README.md) &nbsp; / &nbsp; [Finance & tax](../tracks/finance.md) &nbsp; / &nbsp; **Week 23**
+
+[DOCX](../Week%2023%20-%20Multicurrency%20%26%20Revaluation%20in%20NetSuite/MultiCurrency%20%26%20Revaluation.docx) · [Glossary](../resources/glossary.md)
+
+<!-- guide:end -->
+
 # Week 23 – Multi-Currency & Revaluation in NetSuite
 
 ## Overview
@@ -133,3 +143,11 @@ Whether you're a **NetSuite Developer**, **Administrator**, **Functional Consult
 ## Next Week
 
 **Week 24 – Accounting Period Control & Closing Process**, where we'll explore how NetSuite manages Accounting Periods, Fiscal Period Hierarchies, Locking vs. Closing, the Period Close Checklist, Accounting Period Window, Quick Close, Reopening Periods, Year-End Closing, Multi-Book Accounting, SuiteScript period validation, and enterprise financial close governance.
+
+<!-- trail:start -->
+
+---
+
+← [Tax calculation and governance](../Week-22%20Tax%20Architecture%20Deep%20Dive/README.md) &nbsp; · &nbsp; [All weeks](../resources/weeks.md) &nbsp; · &nbsp; [Period close](../Week-24%20Accounting%20Periods/README.md) →
+
+<!-- trail:end -->
