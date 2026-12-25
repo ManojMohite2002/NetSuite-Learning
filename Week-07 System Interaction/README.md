@@ -1,3 +1,13 @@
+<!-- guide:start -->
+
+![System architecture](../assets/guide/architecture.svg)
+
+[All tracks](../README.md) &nbsp; / &nbsp; [System architecture](../tracks/architecture.md) &nbsp; / &nbsp; **Week 07**
+
+[DOCX](../Week-07%20System%20Interaction/System%20Interations.docx) · [Glossary](../resources/glossary.md)
+
+<!-- guide:end -->
+
 # Week 07 – NetSuite Item-Centric Architecture
 
 ## Overview
@@ -72,3 +82,11 @@ This week's documentation covers:
 ## Next Topic
 
 **Week 08 – NetSuite Reporting & Valuation Architecture**
+
+<!-- trail:start -->
+
+---
+
+← [Enterprise system complexity](../Week-06%20Enterprise%20System%20Complexity/README.md) &nbsp; · &nbsp; [All weeks](../resources/weeks.md) &nbsp; · &nbsp; [Reporting and valuation](../Week-08%20Reporting%20Architecture/README.md) →
+
+<!-- trail:end -->

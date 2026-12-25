@@ -1,3 +1,13 @@
+<!-- guide:start -->
+
+![System architecture](../assets/guide/architecture.svg)
+
+[All tracks](../README.md) &nbsp; / &nbsp; [System architecture](../tracks/architecture.md) &nbsp; / &nbsp; **Week 06**
+
+[DOCX](../Week-06%20Enterprise%20System%20Complexity/Enterprise%20System%20Complexity.docx) · [Glossary](../resources/glossary.md)
+
+<!-- guide:end -->
+
 # Week 06 – NetSuite Enterprise System Complexity Architecture
 
 ## Overview
@@ -69,3 +79,10 @@ This week's documentation covers:
 
 **Week 07 – System Interactions of Items**
 
+<!-- trail:start -->
+
+---
+
+← [Revenue recognition](../Week-05%20Revenue%20Recognition/README.md) &nbsp; · &nbsp; [All weeks](../resources/weeks.md) &nbsp; · &nbsp; [Item interactions](../Week-07%20System%20Interaction/README.md) →
+
+<!-- trail:end -->

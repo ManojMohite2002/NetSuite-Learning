@@ -1,3 +1,13 @@
+<!-- guide:start -->
+
+![Finance & tax](../assets/guide/finance.svg)
+
+[All tracks](../README.md) &nbsp; / &nbsp; [Finance & tax](../tracks/finance.md) &nbsp; / &nbsp; **Week 22**
+
+[DOCX](../Week-22%20Tax%20Architecture%20Deep%20Dive/TaxArchitecture_NetSuite_Week22.docx) · [Glossary](../resources/glossary.md)
+
+<!-- guide:end -->
+
 # Week 22 – Tax Architecture Deep Dive
 
 ## Overview
@@ -131,3 +141,11 @@ Whether you're a **NetSuite Developer**, **Administrator**, **Functional Consult
 **Next Week:** 
 **Week 23 – Multi-Currency & Revaluation in NetSuite**, 
 where we'll explore how organizations manage multiple currencies, currency exchange rates, foreign currency revaluation, realized and unrealized gains and losses, consolidated exchange rates, global financial consolidation, and SuiteScript-based currency automation for accurate financial reporting across multi-subsidiary and multinational business operations.
+
+<!-- trail:start -->
+
+---
+
+← [Legacy tax and SuiteTax](../Week-21%20Tax%20Architecture%20%28Legacy%20%2B%20SuiteTax%29/README.md) &nbsp; · &nbsp; [All weeks](../resources/weeks.md) &nbsp; · &nbsp; [Multicurrency and revaluation](../Week%2023%20-%20Multicurrency%20%26%20Revaluation%20in%20NetSuite/README.md) →
+
+<!-- trail:end -->

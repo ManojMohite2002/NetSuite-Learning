@@ -1,0 +1,246 @@
+{
+  "tracks": {
+    "foundations": [
+      "ERP foundations",
+      "What do items cost and how are they recorded?",
+      "#50e6cc"
+    ],
+    "architecture": [
+      "System architecture",
+      "How do records, scripts and controls interact?",
+      "#76baff"
+    ],
+    "processes": [
+      "Business processes",
+      "Follow purchases, sales and returns through the ledger.",
+      "#ffbc70"
+    ],
+    "finance": [
+      "Finance & tax",
+      "Explore credit, reconciliation, tax and close.",
+      "#f49cb7"
+    ],
+    "analytics": [
+      "Reporting & analytics",
+      "Build dashboards and investigate slow searches.",
+      "#c0de74"
+    ],
+    "ai": [
+      "AI & automation",
+      "Compare connectors, APIs and tools inside NetSuite.",
+      "#c6a9ff"
+    ]
+  },
+  "lessons": [
+    {
+      "week": 1,
+      "title": "ERP fundamentals",
+      "track": "foundations",
+      "folder": "week-01-erp-fundamentals"
+    },
+    {
+      "week": 2,
+      "title": "Master data",
+      "track": "foundations",
+      "folder": "Week-02 Masters"
+    },
+    {
+      "week": 3,
+      "title": "Item architecture",
+      "track": "foundations",
+      "folder": "week-03"
+    },
+    {
+      "week": 4,
+      "title": "Costing methods",
+      "track": "foundations",
+      "folder": "Week-04 Costing Methods"
+    },
+    {
+      "week": 5,
+      "title": "Revenue recognition",
+      "track": "foundations",
+      "folder": "Week-05 Revenue Recognition"
+    },
+    {
+      "week": 6,
+      "title": "Enterprise system complexity",
+      "track": "architecture",
+      "folder": "Week-06 Enterprise System Complexity"
+    },
+    {
+      "week": 7,
+      "title": "Item interactions",
+      "track": "architecture",
+      "folder": "Week-07 System Interaction"
+    },
+    {
+      "week": 8,
+      "title": "Reporting and valuation",
+      "track": "architecture",
+      "folder": "Week-08 Reporting Architecture"
+    },
+    {
+      "week": 9,
+      "title": "Development and automation",
+      "track": "architecture",
+      "folder": "Week-09 Developer & Automation Architecture"
+    },
+    {
+      "week": 10,
+      "title": "Item governance and risk",
+      "track": "architecture",
+      "folder": "Week-10 Item Governance & Risk Control"
+    },
+    {
+      "week": 11,
+      "title": "Transaction lifecycle and GL posting",
+      "track": "architecture",
+      "folder": "Week-11 Transaction Lifecycle & Posting GL Basics"
+    },
+    {
+      "week": 12,
+      "title": "Procure to pay",
+      "track": "processes",
+      "folder": "Week-12 Procure to Pay"
+    },
+    {
+      "week": 13,
+      "title": "Purchase returns and vendor credits",
+      "track": "processes",
+      "folder": "Week-13 P2P Return Flow"
+    },
+    {
+      "week": 14,
+      "title": "Order to cash",
+      "track": "processes",
+      "folder": "Week-14 Order to Cash Flow"
+    },
+    {
+      "week": 15,
+      "title": "Sales returns and refunds",
+      "track": "processes",
+      "folder": "Week-15 O2C Return Flow"
+    },
+    {
+      "week": 16,
+      "title": "Record to report",
+      "track": "processes",
+      "folder": "Week-16 Record to Report (R2R)"
+    },
+    {
+      "week": 17,
+      "title": "Credit management and dunning",
+      "track": "finance",
+      "folder": "Week-17 Credit Management"
+    },
+    {
+      "week": 18,
+      "title": "Bank reconciliation",
+      "track": "finance",
+      "folder": "Week-18 Bank Reconciliation"
+    },
+    {
+      "week": 19,
+      "title": "Intercompany elimination",
+      "track": "finance",
+      "folder": "Week-19 Intercompany Elimination"
+    },
+    {
+      "week": 20,
+      "title": "Deferred revenue",
+      "track": "finance",
+      "folder": "Week-20 Revenue Recognition & Deferred Revenue"
+    },
+    {
+      "week": 21,
+      "title": "Legacy tax and SuiteTax",
+      "track": "finance",
+      "folder": "Week-21 Tax Architecture (Legacy + SuiteTax)"
+    },
+    {
+      "week": 22,
+      "title": "Tax calculation and governance",
+      "track": "finance",
+      "folder": "Week-22 Tax Architecture Deep Dive"
+    },
+    {
+      "week": 23,
+      "title": "Multicurrency and revaluation",
+      "track": "finance",
+      "folder": "Week 23 - Multicurrency & Revaluation in NetSuite"
+    },
+    {
+      "week": 24,
+      "title": "Period close",
+      "track": "finance",
+      "folder": "Week-24 Accounting Periods"
+    },
+    {
+      "week": 25,
+      "title": "Budgeting and financial reporting",
+      "track": "finance",
+      "folder": "Week-25 Budgeting & Financial Overview"
+    },
+    {
+      "week": 26,
+      "title": "KPIs and executive dashboards",
+      "track": "analytics",
+      "folder": "Week-26 KPI Framework & Dashboards"
+    },
+    {
+      "week": 27,
+      "title": "Saved search fundamentals",
+      "track": "analytics",
+      "folder": "Week-27 Saved Search Fundamentals"
+    },
+    {
+      "week": 28,
+      "title": "Advanced search and performance",
+      "track": "analytics",
+      "folder": "Week-28 Advance Saved Search"
+    },
+    {
+      "week": 29,
+      "title": "NetSuite AI features",
+      "track": "ai",
+      "folder": "NetSuite AI Features/Week 29 NetSuite AI Features"
+    },
+    {
+      "week": 30,
+      "title": "Connecting Claude through MCP",
+      "track": "ai",
+      "folder": "NetSuite AI Features/Week 30 NetSuite-Claude AI Integration (MCP)"
+    },
+    {
+      "week": 31,
+      "title": "Calling Claude through REST",
+      "track": "ai",
+      "folder": "NetSuite AI Features/Week 31 Claude AI Integration through REST WEB Services"
+    },
+    {
+      "week": 32,
+      "title": "SuiteScript N/llm",
+      "track": "ai",
+      "folder": "NetSuite AI Features/Week 32 NEetSuite LLM Module"
+    },
+    {
+      "week": 33,
+      "title": "AI connectors beyond Claude",
+      "track": "ai",
+      "folder": "NetSuite AI Features/Week 33 - NetSuite AI Beyond Claude"
+    },
+    {
+      "week": 34,
+      "title": "Prompt Studio and Text Enhance",
+      "track": "ai",
+      "folder": "NetSuite AI Features/Week 34 - Prompt Studio & Text Enhance"
+    },
+    {
+      "week": 35,
+      "title": "SuiteCloud Developer Assistant",
+      "track": "ai",
+      "folder": "NetSuite AI Features/Week 35 -  Suite Cloud Developer Assistant"
+    }
+  ]
+}

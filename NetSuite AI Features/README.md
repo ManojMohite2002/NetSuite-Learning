@@ -1,52 +1,32 @@
-<div align="center">
+![NetSuite AI series](../assets/banner_ai_series.png)
 
-![Banner](assets/banner.png)
-
-![Series](https://img.shields.io/badge/NetSuite-AI%20Series-2F7FD6?style=for-the-badge&logo=oracle&logoColor=white)
-![Published](https://img.shields.io/badge/Documents%20Published-5-14B8A6?style=for-the-badge)
-![Focus](https://img.shields.io/badge/Focus-MCP%20%2B%20API%20%2B%20N%2Fllm-8B5CF6?style=for-the-badge)
-![Updated](https://img.shields.io/badge/Updated-Dec%202026-F59E0B?style=for-the-badge)
-![Built](https://img.shields.io/badge/Built-In%20Public-EF4444?style=for-the-badge)
-
-### How AI is changing everyday NetSuite work, and how to connect AI tools like Claude and ChatGPT safely
-
-**Short, clean documents. Real setup steps. Honest notes on what is live and what is only announced.**
-
-[⚡ In one minute](#-in-one-minute) &nbsp;•&nbsp; [📚 All documents](#-all-documents) &nbsp;•&nbsp; [🚪 Three doors](#-three-doors-into-netsuite-ai) &nbsp;•&nbsp; [🧭 Where to start](#-where-to-start) &nbsp;•&nbsp; [🗺️ Roadmap](#%EF%B8%8F-series-roadmap) &nbsp;•&nbsp; [⬅️ Main repo](../README.md)
-
-</div>
-
----
+# NetSuite AI · From connectors to developer tools
 
 ## ⚡ In one minute
 
-> [!TIP]
-> This series is my learning path through **AI in NetSuite**. It starts with what NetSuite has shipped, then covers the three ways to bring AI into NetSuite: connecting an outside AI client such as **Claude** or **ChatGPT** with **MCP**, calling the **Claude API** from a Suitelet, and using NetSuite's own **N/llm** module with **AI Units**. Every document is short, easy to follow, and written so you can try it in a Sandbox account.
-
-| 🎯 You want to | 📖 Read |
-|---|---|
-| See what NetSuite AI offers and when it arrived | [Document 01: New AI Features](./Document-01-New-AI-Features/) |
-| Connect Claude to NetSuite, step by step | [Document 02: Claude AI Integration](./Document-02-Claude-AI-Integration/) |
-| Build a Claude-powered page inside NetSuite | [Document 03: Claude AI Inside NetSuite](./Document-03-Claude-AI-Inside-NetSuite/) |
-| Use AI inside scripts and understand AI Units | [Document 04: NetSuite N/llm Module](./Document-04-NetSuite-Nllm-Module/) |
-| Connect ChatGPT or other AI clients, and build custom tools | [Document 05: AI Connector Beyond Claude](./Document-05-AI-Connector-Beyond-Claude/) |
-| Judge what is safe to enable | The security and checklist sections of each document |
-
---- 
+Start with the task. Do you want to ask a question from an external assistant, add a model call to a script, or help someone write text inside a record?
 
 ## 📚 All documents
 
-| # | Document | What you get | Status |
-|---|---|---|---|
-| 01 | **[New AI Features in NetSuite](./Document-01-New-AI-Features/)** | Release timeline from 2023 to SuiteWorld 2026, feature guide, adoption checklist | ✅ Published |
-| 02 | **[Claude AI Integration with NetSuite](./Document-02-Claude-AI-Integration/)** | MCP explained, 6-step setup, role permissions, test prompts, common fixes | ✅ Published |
-| 03 | **[Claude AI Inside NetSuite](./Document-03-Claude-AI-Inside-NetSuite/)** | Call the Claude API from a Suitelet, paid credits, prompt tips, speed and limits | ✅ Published |
-| 04 | **[NetSuite N/llm Module](./Document-04-NetSuite-Nllm-Module/)** | Built-in generative AI for SuiteScript, AI Units (get, check, buy), benefits and limitations | ✅ Published |
-| 05 | **[AI Connector Beyond Claude](./Document-05-AI-Connector-Beyond-Claude/)** | Connect ChatGPT, which AI clients can connect, custom tools | ✅ Published |
-| FN 01 | Field Note: Connecting Claude AI to NetSuite | Lessons from real use | 🚧 In progress |
-| 06 | ODBC and SuiteAnalytics reporting | Reporting outside NetSuite | 📝 Planned |
+<!-- ai:start -->
 
----
+![AI & automation](../assets/guide/ai.svg)
+
+[All tracks](../README.md) · [Chronological index](../resources/weeks.md) · [Glossary](../resources/glossary.md)
+
+Compare connectors, APIs and tools inside NetSuite.
+
+| Week | Read the lesson | Resources |
+| :-- | :-- | :-- |
+| 29 | [NetSuite AI features](../NetSuite%20AI%20Features/Week%2029%20NetSuite%20AI%20Features/README.md) | [DOCX](../NetSuite%20AI%20Features/Week%2029%20NetSuite%20AI%20Features/NetSuite_New_AI_Features_Document01.docx) · [PDF](../NetSuite%20AI%20Features/Week%2029%20NetSuite%20AI%20Features/NetSuite_New_AI_Features_Document01.pdf) |
+| 30 | [Connecting Claude through MCP](../NetSuite%20AI%20Features/Week%2030%20NetSuite-Claude%20AI%20Integration%20%28MCP%29/README.md) | [DOCX](../NetSuite%20AI%20Features/Week%2030%20NetSuite-Claude%20AI%20Integration%20%28MCP%29/ClaudeMCPIntegration_NetSuite_Week30.docx) · [PDF](../NetSuite%20AI%20Features/Week%2030%20NetSuite-Claude%20AI%20Integration%20%28MCP%29/ClaudeMCPIntegration_NetSuite_Week30.pdf) |
+| 31 | [Calling Claude through REST](../NetSuite%20AI%20Features/Week%2031%20Claude%20AI%20Integration%20through%20REST%20WEB%20Services/README.md) | [DOCX](../NetSuite%20AI%20Features/Week%2031%20Claude%20AI%20Integration%20through%20REST%20WEB%20Services/ClaudeAPIInsideNetSuite_Week31.docx) · [PDF](../NetSuite%20AI%20Features/Week%2031%20Claude%20AI%20Integration%20through%20REST%20WEB%20Services/ClaudeAPIInsideNetSuite_Week31.pdf) |
+| 32 | [SuiteScript N/llm](../NetSuite%20AI%20Features/Week%2032%20NEetSuite%20LLM%20Module/README.md) | [DOCX](../NetSuite%20AI%20Features/Week%2032%20NEetSuite%20LLM%20Module/NllmModule_NetSuite_Week32.docx) · [PDF](../NetSuite%20AI%20Features/Week%2032%20NEetSuite%20LLM%20Module/NllmModule_NetSuite_Week32.pdf) |
+| 33 | [AI connectors beyond Claude](../NetSuite%20AI%20Features/Week%2033%20-%20NetSuite%20AI%20Beyond%20Claude/README.md) | [DOCX](../NetSuite%20AI%20Features/Week%2033%20-%20NetSuite%20AI%20Beyond%20Claude/AIConnectorBeyondClaude_NetSuite_Week33.docx) · [PDF](../NetSuite%20AI%20Features/Week%2033%20-%20NetSuite%20AI%20Beyond%20Claude/AIConnectorBeyondClaude_NetSuite_Week33.pdf) |
+| 34 | [Prompt Studio and Text Enhance](../NetSuite%20AI%20Features/Week%2034%20-%20Prompt%20Studio%20%26%20Text%20Enhance/README.md) | [DOCX](../NetSuite%20AI%20Features/Week%2034%20-%20Prompt%20Studio%20%26%20Text%20Enhance/PromptStudio_TextEnhance_NetSuite_Week34.docx) · [PDF](../NetSuite%20AI%20Features/Week%2034%20-%20Prompt%20Studio%20%26%20Text%20Enhance/PromptStudio_TextEnhance_NetSuite_Week34.pdf) |
+| 35 | [SuiteCloud Developer Assistant](../NetSuite%20AI%20Features/Week%2035%20-%20%20Suite%20Cloud%20Developer%20Assistant/README.md) | [DOCX](../NetSuite%20AI%20Features/Week%2035%20-%20%20Suite%20Cloud%20Developer%20Assistant/SuiteCloudDeveloperAssistant_NetSuite_Week35.docx) · [PDF](../NetSuite%20AI%20Features/Week%2035%20-%20%20Suite%20Cloud%20Developer%20Assistant/SuiteCloudDeveloperAssistant_NetSuite_Week35.pdf) |
+
+<!-- ai:end -->
 
 ## 🚪 Three doors into NetSuite AI
 
@@ -63,26 +43,16 @@
 ## 🧭 Where to start
 
 ```mermaid
-flowchart LR
-    A["📘 Doc 01<br/>What NetSuite AI offers"] --> B["🔌 Doc 02<br/>Claude with MCP"]
-    B --> C["🧩 Doc 03<br/>Claude API"]
-    C --> D["🧠 Doc 04<br/>N/llm and AI Units"]
-    D --> E["🔗 Doc 05<br/>Connector and custom tools"]
-    E --> F["🧪 Next<br/>Field Note and reporting"]
-    classDef done fill:#EAF2FC,stroke:#2F7FD6,stroke-width:2px,color:#0F1B2D;
-    classDef plan fill:#F3EEFF,stroke:#8B5CF6,stroke-width:2px,color:#0F1B2D;
-    class A,B,C,D,E done;
-    class F plan;
+flowchart TD
+ A[Where does the task begin?] --> B[External assistant]
+ A --> C[NetSuite script]
+ A --> D[User interface]
+ B --> E[MCP · Weeks 30 and 33]
+ C --> F[REST · Week 31]
+ C --> G[N/llm · Week 32]
+ D --> H[Prompt Studio · Week 34]
+ D --> I[Developer Assistant · Week 35]
 ```
-
-| 👤 If you are | 🚀 Start with |
-|---|---|
-| New to NetSuite AI | Document 01, then Document 02 |
-| A NetSuite admin who wants to try Claude or ChatGPT | Document 02, then Document 05, in a Sandbox account |
-| A developer or consultant | Documents 03 and 04, then the custom tools in Document 05 |
-| Evaluating AI for your business | Document 01 timeline and checklist, plus the AI Units section of Document 04 |
-
----
 
 ## 📖 What each document covers
 
@@ -142,20 +112,14 @@ flowchart LR
 
 ---
 
+
+**06 · Prompt Studio and Text Enhance** — Follow the path from a reusable prompt to text in a record.
+
+**07 · SuiteCloud Developer Assistant** — Review setup, development workflow and limitations.
+
 ## 🗺️ Series roadmap
 
-<details>
-<summary><b>What is planned next</b></summary>
-
-- 🚧 **Field Note 01:** connecting Claude to NetSuite, with lessons from real use
-- 📝 **Document 06:** ODBC and SuiteAnalytics reporting
-- 📝 **Under consideration:** Prompt Studio and Text Enhance in practice, and the SuiteCloud Developer Assistant
-
-Plans can change as NetSuite releases new features.
-
-</details>
-
----
+Use the [weekly index](../resources/weeks.md) to see where AI fits into the wider ERP learning journey.
 
 ## 🧰 How this series is written
 
@@ -171,21 +135,7 @@ Plans can change as NetSuite releases new features.
 
 ## 📂 Folder structure
 
-```text
-AI-Series/
-├── assets/                                  # series banner
-├── Document-01-New-AI-Features/             # README, PDF, Word, assets
-├── Document-02-Claude-AI-Integration/       # README, PDF, Word, assets
-├── Document-03-Claude-AI-Inside-NetSuite/   # README, PDF, Word, assets
-├── Document-04-NetSuite-Nllm-Module/        # README, PDF, Word, assets
-├── Document-05-AI-Connector-Beyond-Claude/  # README, PDF, Word, assets
-├── Field-Notes/                             # real-world notes
-└── README.md                                # you are here
-```
-
-Each document folder has its own README, plus a downloadable **PDF** and **Word** file.
-
----
+Each week has a README, its supporting artwork and links to available documents. The table above follows the actual folder names.
 
 ## 🤝 Connect
 

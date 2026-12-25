@@ -1,3 +1,13 @@
+<!-- guide:start -->
+
+![Business processes](../assets/guide/processes.svg)
+
+[All tracks](../README.md) &nbsp; / &nbsp; [Business processes](../tracks/processes.md) &nbsp; / &nbsp; **Week 16**
+
+[DOCX](../Week-16%20Record%20to%20Report%20%28R2R%29/Week16_R2R_Architecture.docx) · [Glossary](../resources/glossary.md)
+
+<!-- guide:end -->
+
 # Week 16 – Record-to-Report (R2R) Architecture
 
 ## Overview
@@ -310,3 +320,11 @@ Because eventually every finance department discovers the uncomfortable differen
 and
 
 > Cash actually collected from customers.
+
+<!-- trail:start -->
+
+---
+
+← [Sales returns and refunds](../Week-15%20O2C%20Return%20Flow/README.md) &nbsp; · &nbsp; [All weeks](../resources/weeks.md) &nbsp; · &nbsp; [Credit management and dunning](../Week-17%20Credit%20Management/README.md) →
+
+<!-- trail:end -->

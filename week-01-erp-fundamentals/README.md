@@ -1,3 +1,13 @@
+<!-- guide:start -->
+
+![ERP foundations](../assets/guide/foundations.svg)
+
+[All tracks](../README.md) &nbsp; / &nbsp; [ERP foundations](../tracks/foundations.md) &nbsp; / &nbsp; **Week 01**
+
+[DOCX](../week-01-erp-fundamentals/ERP%20Documentation.docx) · [Glossary](../resources/glossary.md)
+
+<!-- guide:end -->
+
 # Week 01 – ERP Fundamentals
 
 ## Overview
@@ -47,3 +57,11 @@ All departments operate on the same shared database.
 ## Next Topic
 
 Week 02 – NetSuite Master Data Architecture
+
+<!-- trail:start -->
+
+---
+
+[All weeks](../resources/weeks.md) &nbsp; · &nbsp; [Master data](../Week-02%20Masters/README.md) →
+
+<!-- trail:end -->

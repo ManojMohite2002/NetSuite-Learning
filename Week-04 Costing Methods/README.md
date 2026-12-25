@@ -1,3 +1,13 @@
+<!-- guide:start -->
+
+![ERP foundations](../assets/guide/foundations.svg)
+
+[All tracks](../README.md) &nbsp; / &nbsp; [ERP foundations](../tracks/foundations.md) &nbsp; / &nbsp; **Week 04**
+
+[DOCX 1](../Week-04%20Costing%20Methods/Costing%20Methods.docx) · [DOCX 2](../Week-04%20Costing%20Methods/Revenue%20Recognition.docx) · [Glossary](../resources/glossary.md)
+
+<!-- guide:end -->
+
 # Week 04 – NetSuite Costing Engine Architecture
 
 ## Overview
@@ -66,3 +76,11 @@ This week's documentation covers:
 **Week 05 – NetSuite Revenue Recognition Architecture**
 
 Next week explores how NetSuite determines **when revenue is recognized**, how **deferred revenue is managed**, and how the **Advanced Revenue Management (ARM) framework** ensures compliance with modern accounting standards such as ASC 606 and IFRS 15.
+
+<!-- trail:start -->
+
+---
+
+← [Item architecture](../week-03/README.md) &nbsp; · &nbsp; [All weeks](../resources/weeks.md) &nbsp; · &nbsp; [Revenue recognition](../Week-05%20Revenue%20Recognition/README.md) →
+
+<!-- trail:end -->

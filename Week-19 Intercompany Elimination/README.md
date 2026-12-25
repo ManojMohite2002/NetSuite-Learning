@@ -1,3 +1,13 @@
+<!-- guide:start -->
+
+![Finance & tax](../assets/guide/finance.svg)
+
+[All tracks](../README.md) &nbsp; / &nbsp; [Finance & tax](../tracks/finance.md) &nbsp; / &nbsp; **Week 19**
+
+[DOCX](../Week-19%20Intercompany%20Elimination/Intercompany_Elimination_NetSuite_Week19.docx) · [Glossary](../resources/glossary.md)
+
+<!-- guide:end -->
+
 # Week 19 – Intercompany Elimination Architecture
 
 ## Overview
@@ -223,3 +233,11 @@ Because eventually every organization discovers the difference between:
 and
 
 > Recognizing that revenue accurately as the performance obligation is fulfilled.
+
+<!-- trail:start -->
+
+---
+
+← [Bank reconciliation](../Week-18%20Bank%20Reconciliation/README.md) &nbsp; · &nbsp; [All weeks](../resources/weeks.md) &nbsp; · &nbsp; [Deferred revenue](../Week-20%20Revenue%20Recognition%20%26%20Deferred%20Revenue/README.md) →
+
+<!-- trail:end -->

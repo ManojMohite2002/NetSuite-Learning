@@ -1,3 +1,13 @@
+<!-- guide:start -->
+
+![AI & automation](../../assets/guide/ai.svg)
+
+[All tracks](../../README.md) &nbsp; / &nbsp; [AI & automation](../../NetSuite%20AI%20Features/README.md) &nbsp; / &nbsp; **Week 35**
+
+[DOCX](../../NetSuite%20AI%20Features/Week%2035%20-%20%20Suite%20Cloud%20Developer%20Assistant/SuiteCloudDeveloperAssistant_NetSuite_Week35.docx) · [PDF](../../NetSuite%20AI%20Features/Week%2035%20-%20%20Suite%20Cloud%20Developer%20Assistant/SuiteCloudDeveloperAssistant_NetSuite_Week35.pdf) · [Glossary](../../resources/glossary.md)
+
+<!-- guide:end -->
+
 <div align="center">
 
 ![Banner](assets/banner.png)
@@ -197,9 +207,7 @@ flowchart LR
 
 ## 🧭 Series navigation
 
-| ⬅️ Previous | 📍 Current | ➡️ Next |
-|---|---|---|
-| [Document 06: Prompt Studio and Text Enhance](../) | **Document 07: SuiteCloud Developer Assistant** | Coming soon |
+[Return to the AI collection](../README.md) · Continue to the adjacent weeks below.
 
 ---
 
@@ -211,3 +219,11 @@ flowchart LR
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/manojmohite2002/)
 
 </div>
+
+<!-- trail:start -->
+
+---
+
+← [Prompt Studio and Text Enhance](../../NetSuite%20AI%20Features/Week%2034%20-%20Prompt%20Studio%20%26%20Text%20Enhance/README.md) &nbsp; · &nbsp; [All weeks](../../resources/weeks.md)
+
+<!-- trail:end -->

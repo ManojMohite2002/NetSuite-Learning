@@ -1,3 +1,13 @@
+<!-- guide:start -->
+
+![Reporting & analytics](../assets/guide/analytics.svg)
+
+[All tracks](../README.md) &nbsp; / &nbsp; [Reporting & analytics](../tracks/analytics.md) &nbsp; / &nbsp; **Week 28**
+
+[DOCX](../Week-28%20Advance%20Saved%20Search/AdvancedSavedSearchPerformance_NetSuite_Week28.docx) · [Glossary](../resources/glossary.md)
+
+<!-- guide:end -->
+
 # Week 28 – Advanced Saved Search & Performance in NetSuite
 
 ## Overview
@@ -249,3 +259,21 @@ The learning progression is:
 
 The README deliberately preserves the Week 27 structure, while the Week 28 content is grounded in the document's actual sections and final learning summary, including joins/filter expressions, SQL formulas, auditing, persistence/APM, and `N/search` paging. :contentReference[oaicite:1]{index=1}
 ```
+
+
+### Visual walkthrough
+
+One example sequence, which can vary by configuration.
+
+```mermaid
+flowchart LR
+ S0[Define the result] --> S1[Narrow the criteria] --> S2[Select columns] --> S3[Check timing and totals]
+```
+
+<!-- trail:start -->
+
+---
+
+← [Saved search fundamentals](../Week-27%20Saved%20Search%20Fundamentals/README.md) &nbsp; · &nbsp; [All weeks](../resources/weeks.md) &nbsp; · &nbsp; [NetSuite AI features](../NetSuite%20AI%20Features/Week%2029%20NetSuite%20AI%20Features/README.md) →
+
+<!-- trail:end -->

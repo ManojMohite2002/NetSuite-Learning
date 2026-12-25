@@ -1,3 +1,13 @@
+<!-- guide:start -->
+
+![AI & automation](../../assets/guide/ai.svg)
+
+[All tracks](../../README.md) &nbsp; / &nbsp; [AI & automation](../../NetSuite%20AI%20Features/README.md) &nbsp; / &nbsp; **Week 34**
+
+[DOCX](../../NetSuite%20AI%20Features/Week%2034%20-%20Prompt%20Studio%20%26%20Text%20Enhance/PromptStudio_TextEnhance_NetSuite_Week34.docx) · [PDF](../../NetSuite%20AI%20Features/Week%2034%20-%20Prompt%20Studio%20%26%20Text%20Enhance/PromptStudio_TextEnhance_NetSuite_Week34.pdf) · [Glossary](../../resources/glossary.md)
+
+<!-- guide:end -->
+
 <div align="center">
 
 ![Week 34 banner](assets/banner.png)
@@ -196,3 +206,11 @@ Week34_PromptStudio_TextEnhance/
 Part of the weekly [NetSuite-Learning](https://github.com/ManojMohite2002/NetSuite-Learning) series · Week 34 · 19 Dec 2026
 
 </div>
+
+<!-- trail:start -->
+
+---
+
+← [AI connectors beyond Claude](../../NetSuite%20AI%20Features/Week%2033%20-%20NetSuite%20AI%20Beyond%20Claude/README.md) &nbsp; · &nbsp; [All weeks](../../resources/weeks.md) &nbsp; · &nbsp; [SuiteCloud Developer Assistant](../../NetSuite%20AI%20Features/Week%2035%20-%20%20Suite%20Cloud%20Developer%20Assistant/README.md) →
+
+<!-- trail:end -->

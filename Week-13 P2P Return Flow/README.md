@@ -1,3 +1,13 @@
+<!-- guide:start -->
+
+![Business processes](../assets/guide/processes.svg)
+
+[All tracks](../README.md) &nbsp; / &nbsp; [Business processes](../tracks/processes.md) &nbsp; / &nbsp; **Week 13**
+
+[DOCX](../Week-13%20P2P%20Return%20Flow/Week13_P2P_Return_Flow_Architecture.docx) · [Glossary](../resources/glossary.md)
+
+<!-- guide:end -->
+
 # Week 13 – P2P Return Flow & Vendor Credit Architecture
 
 ## Overview
@@ -180,3 +190,11 @@ Because enterprise systems eventually evolve into one giant synchronized machine
 Because inventory systems are ultimately elaborate machines designed to answer one terrifying executive question:
 
 “Why does the warehouse value not match the Balance Sheet again?”
+
+<!-- trail:start -->
+
+---
+
+← [Procure to pay](../Week-12%20Procure%20to%20Pay/README.md) &nbsp; · &nbsp; [All weeks](../resources/weeks.md) &nbsp; · &nbsp; [Order to cash](../Week-14%20Order%20to%20Cash%20Flow/README.md) →
+
+<!-- trail:end -->

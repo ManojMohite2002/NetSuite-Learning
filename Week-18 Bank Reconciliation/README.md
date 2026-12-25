@@ -1,3 +1,13 @@
+<!-- guide:start -->
+
+![Finance & tax](../assets/guide/finance.svg)
+
+[All tracks](../README.md) &nbsp; / &nbsp; [Finance & tax](../tracks/finance.md) &nbsp; / &nbsp; **Week 18**
+
+[DOCX](../Week-18%20Bank%20Reconciliation/Bank_Reconciliation_NetSuite_Week18.docx) · [Glossary](../resources/glossary.md)
+
+<!-- guide:end -->
+
 # Week 18 – Bank Reconciliation Architecture
 
 ## Overview
@@ -225,3 +235,21 @@ Because eventually every organization discovers the difference between:
 and
 
 > Eliminating them correctly to present a true consolidated financial position.
+
+
+### Visual walkthrough
+
+One example sequence, which can vary by configuration.
+
+```mermaid
+flowchart LR
+ S0[Bank statement] --> S1[Match transactions] --> S2[Review exceptions] --> S3[Reconcile]
+```
+
+<!-- trail:start -->
+
+---
+
+← [Credit management and dunning](../Week-17%20Credit%20Management/README.md) &nbsp; · &nbsp; [All weeks](../resources/weeks.md) &nbsp; · &nbsp; [Intercompany elimination](../Week-19%20Intercompany%20Elimination/README.md) →
+
+<!-- trail:end -->

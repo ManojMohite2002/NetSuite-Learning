@@ -1,3 +1,13 @@
+<!-- guide:start -->
+
+![Finance & tax](../assets/guide/finance.svg)
+
+[All tracks](../README.md) &nbsp; / &nbsp; [Finance & tax](../tracks/finance.md) &nbsp; / &nbsp; **Week 25**
+
+[DOCX](../Week-25%20Budgeting%20%26%20Financial%20Overview/BudgetingFinancialReporting_NetSuite_Week25.docx) · [Glossary](../resources/glossary.md)
+
+<!-- guide:end -->
+
 # Week 25 – Budgeting & Financial Reporting Architecture in NetSuite
 
 ## Overview
@@ -452,3 +462,11 @@ This repository is intended for:
 ## Next Week
 
 **Week 26 – KPI Framework & Executive Dashboards**, where we'll explore how NetSuite transforms financial and operational data into KPIs, dashboards, scorecards, and executive-level insights for enterprise decision-making.
+
+<!-- trail:start -->
+
+---
+
+← [Period close](../Week-24%20Accounting%20Periods/README.md) &nbsp; · &nbsp; [All weeks](../resources/weeks.md) &nbsp; · &nbsp; [KPIs and executive dashboards](../Week-26%20KPI%20Framework%20%26%20Dashboards/README.md) →
+
+<!-- trail:end -->

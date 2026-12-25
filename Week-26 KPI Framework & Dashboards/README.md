@@ -1,3 +1,13 @@
+<!-- guide:start -->
+
+![Reporting & analytics](../assets/guide/analytics.svg)
+
+[All tracks](../README.md) &nbsp; / &nbsp; [Reporting & analytics](../tracks/analytics.md) &nbsp; / &nbsp; **Week 26**
+
+[DOCX](../Week-26%20KPI%20Framework%20%26%20Dashboards/KPIFramework_ExecutiveDashboards_NetSuite_Week26.docx) · [Glossary](../resources/glossary.md)
+
+<!-- guide:end -->
+
 # Week 26 – KPI Framework & Executive Dashboards in NetSuite
 
 ## Overview
@@ -561,3 +571,11 @@ Saved Search Fundamentals
         ├── Permissions
         ├── Performance
         └── SuiteScript / SuiteQL
+
+<!-- trail:start -->
+
+---
+
+← [Budgeting and financial reporting](../Week-25%20Budgeting%20%26%20Financial%20Overview/README.md) &nbsp; · &nbsp; [All weeks](../resources/weeks.md) &nbsp; · &nbsp; [Saved search fundamentals](../Week-27%20Saved%20Search%20Fundamentals/README.md) →
+
+<!-- trail:end -->

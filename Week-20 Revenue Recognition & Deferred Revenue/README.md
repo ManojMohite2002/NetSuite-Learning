@@ -1,3 +1,13 @@
+<!-- guide:start -->
+
+![Finance & tax](../assets/guide/finance.svg)
+
+[All tracks](../README.md) &nbsp; / &nbsp; [Finance & tax](../tracks/finance.md) &nbsp; / &nbsp; **Week 20**
+
+[DOCX](../Week-20%20Revenue%20Recognition%20%26%20Deferred%20Revenue/RevenueRecognition_NetSuite_Week20.docx) · [Glossary](../resources/glossary.md)
+
+<!-- guide:end -->
+
 # Week 20 – Revenue Recognition & Deferred Revenue Architecture
 
 ## Overview
@@ -254,3 +264,11 @@ Because eventually every organization discovers the difference between:
 and
 
 > Designing a tax architecture that calculates, validates, and reports taxes accurately across multiple jurisdictions.
+
+<!-- trail:start -->
+
+---
+
+← [Intercompany elimination](../Week-19%20Intercompany%20Elimination/README.md) &nbsp; · &nbsp; [All weeks](../resources/weeks.md) &nbsp; · &nbsp; [Legacy tax and SuiteTax](../Week-21%20Tax%20Architecture%20%28Legacy%20%2B%20SuiteTax%29/README.md) →
+
+<!-- trail:end -->

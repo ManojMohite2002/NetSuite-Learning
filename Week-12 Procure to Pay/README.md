@@ -1,3 +1,13 @@
+<!-- guide:start -->
+
+![Business processes](../assets/guide/processes.svg)
+
+[All tracks](../README.md) &nbsp; / &nbsp; [Business processes](../tracks/processes.md) &nbsp; / &nbsp; **Week 12**
+
+[DOCX](../Week-12%20Procure%20to%20Pay/Procure%20to%20Pay%20Flow.docx) · [Glossary](../resources/glossary.md)
+
+<!-- guide:end -->
+
 # Week 12 – Procure-to-Pay (P2P) Lifecycle Architecture
 
 ## Overview
@@ -162,3 +172,21 @@ This includes:
 Because enterprise systems are ultimately designed around one eternal truth:
 
 The happy path survives approximately three business days.
+
+
+### Visual walkthrough
+
+One example sequence, which can vary by configuration.
+
+```mermaid
+flowchart LR
+ S0[Purchase order] --> S1[Item receipt] --> S2[Vendor bill] --> S3[Payment]
+```
+
+<!-- trail:start -->
+
+---
+
+← [Transaction lifecycle and GL posting](../Week-11%20Transaction%20Lifecycle%20%26%20Posting%20GL%20Basics/README.md) &nbsp; · &nbsp; [All weeks](../resources/weeks.md) &nbsp; · &nbsp; [Purchase returns and vendor credits](../Week-13%20P2P%20Return%20Flow/README.md) →
+
+<!-- trail:end -->

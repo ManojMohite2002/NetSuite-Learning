@@ -1,3 +1,13 @@
+<!-- guide:start -->
+
+![System architecture](../assets/guide/architecture.svg)
+
+[All tracks](../README.md) &nbsp; / &nbsp; [System architecture](../tracks/architecture.md) &nbsp; / &nbsp; **Week 11**
+
+[DOCX](../Week-11%20Transaction%20Lifecycle%20%26%20Posting%20GL%20Basics/Transaction%20LifeCycle%20%26%20Posting%20GL%20Basics.docx) · [Glossary](../resources/glossary.md)
+
+<!-- guide:end -->
+
 # Week 11 – Transaction Lifecycle & Posting Engine Basics
 
 ## Overview
@@ -113,4 +123,12 @@ This includes:
 - Data synchronization across systems  
 - External validation and control layers  
 - Financial impact of integrations  
-- Error handling and reconciliation strategies  
+- Error handling and reconciliation strategies
+
+<!-- trail:start -->
+
+---
+
+← [Item governance and risk](../Week-10%20Item%20Governance%20%26%20Risk%20Control/README.md) &nbsp; · &nbsp; [All weeks](../resources/weeks.md) &nbsp; · &nbsp; [Procure to pay](../Week-12%20Procure%20to%20Pay/README.md) →
+
+<!-- trail:end -->

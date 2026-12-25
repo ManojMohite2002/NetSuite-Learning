@@ -1,3 +1,13 @@
+<!-- guide:start -->
+
+![Reporting & analytics](../assets/guide/analytics.svg)
+
+[All tracks](../README.md) &nbsp; / &nbsp; [Reporting & analytics](../tracks/analytics.md) &nbsp; / &nbsp; **Week 27**
+
+[DOCX](../Week-27%20Saved%20Search%20Fundamentals/SavedSearchFundamentals_NetSuite_Week27.docx) · [Glossary](../resources/glossary.md)
+
+<!-- guide:end -->
+
 # Week 27 – Saved Search Fundamentals in NetSuite
 
 ## Overview
@@ -769,3 +779,11 @@ Advanced Saved Search & Performance
 ```
 
 > **Strong search fundamentals → Better reporting architecture → Better NetSuite solutions**
+
+<!-- trail:start -->
+
+---
+
+← [KPIs and executive dashboards](../Week-26%20KPI%20Framework%20%26%20Dashboards/README.md) &nbsp; · &nbsp; [All weeks](../resources/weeks.md) &nbsp; · &nbsp; [Advanced search and performance](../Week-28%20Advance%20Saved%20Search/README.md) →
+
+<!-- trail:end -->

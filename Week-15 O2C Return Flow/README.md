@@ -1,3 +1,13 @@
+<!-- guide:start -->
+
+![Business processes](../assets/guide/processes.svg)
+
+[All tracks](../README.md) &nbsp; / &nbsp; [Business processes](../tracks/processes.md) &nbsp; / &nbsp; **Week 15**
+
+[DOCX](../Week-15%20O2C%20Return%20Flow/Return%20Flow%20Architecture.docx) · [Glossary](../resources/glossary.md)
+
+<!-- guide:end -->
+
 # Week 15 – Order-to-Cash (O2C) Return Flow Architecture
 
 ## Overview
@@ -281,3 +291,11 @@ Record-to-Report (R2R) is the architecture that transforms operational activity 
 > and
 >
 > “Cash actually collected from the customer.”
+
+<!-- trail:start -->
+
+---
+
+← [Order to cash](../Week-14%20Order%20to%20Cash%20Flow/README.md) &nbsp; · &nbsp; [All weeks](../resources/weeks.md) &nbsp; · &nbsp; [Record to report](../Week-16%20Record%20to%20Report%20%28R2R%29/README.md) →
+
+<!-- trail:end -->

@@ -1,3 +1,13 @@
+<!-- guide:start -->
+
+![ERP foundations](../assets/guide/foundations.svg)
+
+[All tracks](../README.md) &nbsp; / &nbsp; [ERP foundations](../tracks/foundations.md) &nbsp; / &nbsp; **Week 03**
+
+[DOCX](../week-03/Item%20Fundamentals.docx) · [Glossary](../resources/glossary.md)
+
+<!-- guide:end -->
+
 # Week 03 – NetSuite Item Architecture
 
 ## Overview
@@ -62,3 +72,11 @@ This week's documentation covers:
 **Week 04 – Costing Engine**
 
 Next week focuses on how NetSuite calculates inventory costs and how costing methods affect financial reporting.
+
+<!-- trail:start -->
+
+---
+
+← [Master data](../Week-02%20Masters/README.md) &nbsp; · &nbsp; [All weeks](../resources/weeks.md) &nbsp; · &nbsp; [Costing methods](../Week-04%20Costing%20Methods/README.md) →
+
+<!-- trail:end -->

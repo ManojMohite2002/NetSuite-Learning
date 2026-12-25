@@ -1,3 +1,13 @@
+<!-- guide:start -->
+
+![Finance & tax](../assets/guide/finance.svg)
+
+[All tracks](../README.md) &nbsp; / &nbsp; [Finance & tax](../tracks/finance.md) &nbsp; / &nbsp; **Week 21**
+
+[DOCX](../Week-21%20Tax%20Architecture%20%28Legacy%20%2B%20SuiteTax%29/TaxArchitecture_NetSuite_Week21.docx) · [Glossary](../resources/glossary.md)
+
+<!-- guide:end -->
+
 # Week 21 – Tax Architecture in NetSuite (Legacy Tax & SuiteTax)
 
 ## Overview
@@ -260,3 +270,11 @@ Because eventually every organization discovers the difference between:
 and
 
 > Designing a scalable, compliant tax architecture that accurately calculates, validates, and reports taxes across multiple jurisdictions.
+
+<!-- trail:start -->
+
+---
+
+← [Deferred revenue](../Week-20%20Revenue%20Recognition%20%26%20Deferred%20Revenue/README.md) &nbsp; · &nbsp; [All weeks](../resources/weeks.md) &nbsp; · &nbsp; [Tax calculation and governance](../Week-22%20Tax%20Architecture%20Deep%20Dive/README.md) →
+
+<!-- trail:end -->
