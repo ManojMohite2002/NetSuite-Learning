@@ -20,6 +20,14 @@ Latest · Week 35 &nbsp; → &nbsp; [SuiteCloud Developer Assistant](NetSuite%20
 
 I started with a question about ERP systems. How does a business decision become a record, a ledger entry and eventually a number on a dashboard? These are my weekly notes as I follow that thread through NetSuite, from item setup to AI integrations.
 
+## Try a batch calculation
+
+An employee sync has **500 usage units** left. Reserve 50 for logging and assume each record costs 10. That leaves room for **45 records**. If the cost rises to 50, the same budget covers **9 records**.
+
+[Try both cases in the SuiteScript planner](https://manojmohite2002.github.io/mahesh-portfolio/#/lab) · [See the employee sync design](https://manojmohite2002.github.io/mahesh-portfolio/#/projects/0)
+
+These are sample costs. Measure actual usage before choosing a production batch size.
+
 ## 🧭 Start here
 
 <!-- tracks:start -->
@@ -187,6 +195,10 @@ Each lesson stays in its published folder so links from earlier posts still work
 
 ---
 
+## Check a guide change
+
+With Node.js 22, run `node scripts/guide.mjs --check` from the repository root. The check validates local references and compares generated pages with the catalog. If pages are stale, run `node scripts/guide.mjs`, review the diff and stage the intended changes before checking again.
+
 ## 🤝 Connect
 
 <div align="center">
@@ -194,7 +206,7 @@ Each lesson stays in its published folder so links from earlier posts still work
 **Built in public. Learning every week.** 🚀
 
 [![GitHub](https://img.shields.io/badge/GitHub-NetSuite--Learning-181717?style=for-the-badge&logo=github)](https://github.com/ManojMohite2002/NetSuite-Learning)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/manojmohite2002/)
+[Explore the interactive lab](https://manojmohite2002.github.io/mahesh-portfolio/#/lab) · [Read the engineering journal](https://manojmohite2002.github.io/mahesh-portfolio/#/journal)
 
 *Feedback, corrections and topic requests are always welcome.*
 
